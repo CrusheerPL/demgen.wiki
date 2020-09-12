@@ -1,9 +1,9 @@
-In this tutorial you can find out how to create the real terrain from data provided by Slovak Geoportal.
+In this tutorial you can find out how to create the `map_dem` from data provided by Slovak Geoportal.
 ### Required software/tools:
 * the demGenerator pack downloaded from this repo
 * Python (3.6 or 3.7)
 * Google Earth Pro
-* QGIS
+* QGIS (in this tutorial: 3.4 Madeira)
 * AC3D or other program which can export objcts to KML format
 * A web bowser
 
@@ -47,15 +47,42 @@ In this case:
 * Run the `demGenerator_mod1` script and wait a moment. Result:
 
 ![10.png](https://abload.de/img/10gdj46.png)
-### Step 3: Downloading the elevation data
+### Step 3: Elevation data downloading
 * Go to the Geoportal: https://zbgis.skgeodesy.sk/mkzbgis/sk/teren and search for the interesting location, then go to the menu and choose `Export data` (`Export údajov`).
 
 ![11.png](https://abload.de/img/11b9qkos.png)
 * Draw the shape which covers full area of your map, then select options like these from screen below, enter your e-mail and click `Export` (`Exportovať`). The link to download the package with DMR 5.0 data will be sent via e-mail.
 
 ![12.png](https://abload.de/img/1222kx5.png)
-* Download the package from link sent via e-mail.
+* Download the package from link sent via e-mail, then unzip it.
 
 ![13.png](https://abload.de/img/1364jas.png)
+* Open QGIS. In the new project load the downloaded elevation data: `Layer` → `Add Layer` → `Add Raster Layer`; in the `Source` section click on the `...`, then go to the `ExportDMR/dmr` folder, choose the `w001001.adf` file and click `Add`. Close the `Data Source Manager`'s window.
 
-(Page under construction)
+![14.png](https://abload.de/img/148ejoy.png)
+* Set the project's CRS to `EPSG:5514` (button is in the lower right corner):
+
+![15.png](https://abload.de/img/15zwkko.png)
+* Set the layer's CRS to `EPSG:5514`:
+
+![16.png](https://abload.de/img/16l2jva.png)
+* Open the Python console (1), then open the text editor (2), open the `demGenerator_mod2_qgis` script (3) and run it (4):
+
+![17.png](https://abload.de/img/175ik01.png)
+* Select the demGen_data directory and wait a moment:
+
+![18.png](https://abload.de/img/1852k2d.png)
+
+Result:
+
+![19.png](https://abload.de/img/19v5j07.png)
+### Step 4: Run the `demGenerator_mod3` script
+Result:
+
+`H(min): 110.64 m, H(max): 126.27 m, dH: 15.62 m, height scale: 255 m`
+
+![20.png](https://abload.de/img/20w7kjc.png)
+
+Creation and implementation of terrain textures you can see on the demGenerator tutorial on YouTube: https://youtu.be/4WGZ4wCk-Es?t=19m35s
+
+**Tutorial by CrusheerPL – latest revision: 2020-09-12**
