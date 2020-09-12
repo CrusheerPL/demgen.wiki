@@ -8,7 +8,7 @@ In this tutorial you can find out how to create the real terrain from data provi
 * A web bowser
 
 ### Step 1: Install the Python environment and required modules
-* Go to this site: [https://www.python.org/downloads/release/python-379/](https://www.python.org/downloads/release/python-379/) and download the executable installer (x86 (32-bit) or x86-64 (64-bit))
+* Go to this site: https://www.python.org/downloads/release/python-379/ and download the executable installer (x86 (32-bit) or x86-64 (64-bit))
 * Run the downloaded installer, check "Add Python ... to PATH" and choose "Customize installation" (see screenshot below)
 
 ![1.png](https://abload.de/img/1j7jy5.png)
@@ -17,7 +17,7 @@ In this tutorial you can find out how to create the real terrain from data provi
 ![2.png](https://abload.de/img/2mpkxa.png)
 * After installation run the "requirementsVerifier" script from the demGenerator pack; it automatically installs the required modules.
 
-### Step 2: Preparing the configuration file
+### Step 2: Preparing the input data
 * Make sure that the elevation data is available for area of interest for you – you can see an availability map below or [here](https://zbgis.skgeodesy.sk/mkzbgis/sk/teren)
 
 ![prehlad_lokalit_lls_njwjee.png](https://abload.de/img/prehlad_lokalit_lls_njwjee.png)
@@ -41,6 +41,21 @@ In this case:
 * Paste the calculated coordinates into the `Latitude` and `Longitude` fields, then click `OK` and save.
 
 ![8.png](https://abload.de/img/8vajor.png)
-* Run the `confgen` script from demGenerator pack, select saved KML, then 
+* Run the `confgen` script from demGenerator pack, select saved KML, then enter the country code (`SK`), map's dimensions (in this example – `4096`), terrain's resolution (`2`) and tiles count (for example `1` or `4`). When you finish, the `demGenerator_config` file will be saved.
+
+![9.png](https://abload.de/img/9gpjw2.png)
+* Run the `demGenerator_mod1` script and wait a moment. Result:
+
+![10.png](https://abload.de/img/10gdj46.png)
+### Step 3: Downloading the elevation data
+* Go to the Geoportal: https://zbgis.skgeodesy.sk/mkzbgis/sk/teren and search for the interesting location, then go to the menu and choose `Export data` (`Export údajov`).
+
+![11.png](https://abload.de/img/11b9qkos.png)
+* Draw the shape which covers full area of your map, then select options like these from screen below, enter your e-mail and click `Export` (`Exportovať`). The link to download the package with DMR 5.0 data will be sent via e-mail.
+
+![12.png](https://abload.de/img/1222kx5.png)
+* Download the package from link sent via e-mail.
+
+![13.png](https://abload.de/img/1364jas.png)
 
 (Page under construction)
