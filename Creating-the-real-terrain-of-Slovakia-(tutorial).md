@@ -5,6 +5,7 @@ In this tutorial you can find out how to create the real terrain from data provi
 * Google Earth Pro
 * QGIS
 * AC3D or other program which can export objcts to KML format
+* A web bowser
 
 ### Step 1: Install the Python environment and required modules
 * Go to this site: [https://www.python.org/downloads/release/python-379/](https://www.python.org/downloads/release/python-379/) and download the executable installer (x86 (32-bit) or x86-64 (64-bit))
