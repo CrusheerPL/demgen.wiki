@@ -51,7 +51,7 @@ In this case:
 * Go to the Geoportal: https://zbgis.skgeodesy.sk/mkzbgis/sk/teren and search for the interesting location, then go to the menu and choose `Export data` (`Export údajov`).
 
 ![11.png](https://abload.de/img/11b9qkos.png)
-* Draw the shape which covers full area of your map, then select options like these from screen below, enter your e-mail and click `Export` (`Exportovať`). The link to download the package with DMR 5.0 data will be sent via e-mail.
+* Select options like these from screen below, then draw the shape which covers full area of your map. Enter your e-mail and click `Export` (`Exportovať`). The link to download the package with DMR 5.0 data will be sent via e-mail.
 
 ![12.png](https://abload.de/img/1222kx5.png)
 * Download the package from link sent via e-mail, then unzip it.
