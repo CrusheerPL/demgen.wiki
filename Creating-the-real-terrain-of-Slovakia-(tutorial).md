@@ -17,7 +17,7 @@ In this tutorial you can find out how to create the `map_dem` from data provided
 ![2.png](https://abload.de/img/2mpkxa.png)
 * After installation run the "requirementsVerifier" script from the demGenerator pack; it automatically installs the required modules.
 
-### Step 2: Preparing the input data
+### Step 2: Prepare the input data
 * Make sure that the elevation data is available for area of interest for you – you can see an availability map below or [here](https://zbgis.skgeodesy.sk/mkzbgis/sk/teren)
 
 ![prehlad_lokalit_lls_njwjee.png](https://abload.de/img/prehlad_lokalit_lls_njwjee.png)
@@ -47,7 +47,7 @@ In this case:
 * Run the `demGenerator_mod1` script and wait a moment. Result:
 
 ![10.png](https://abload.de/img/10gdj46.png)
-### Step 3: Elevation data downloading
+### Step 3: Download the elevation data
 * Go to the Geoportal: https://zbgis.skgeodesy.sk/mkzbgis/sk/teren and search for the interesting location, then go to the menu and choose `Export data` (`Export údajov`).
 
 ![11.png](https://abload.de/img/11b9qkos.png)
