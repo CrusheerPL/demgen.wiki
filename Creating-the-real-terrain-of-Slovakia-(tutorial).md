@@ -29,14 +29,18 @@ In this tutorial you can find out how to create the real terrain from data provi
 ![5.png](https://abload.de/img/51xkmj.png)
 * Open saved KML in the text editor (like Notepad++) and calculate the average values of longitude (w-e) and latitude (n-s) – screen below.
 
-![6.png](https://abload.de/img/66akiz.png)
+![6.png](https://abload.de/img/65rjtc.png)
 ***
 In this case:
 * w-e: `(17,99163603492564 + 18,04663155806484) / 2 = 18,01913379649524`
 * n-s: `(48,11272020828166 + 48,14957578159566) / 2 = 48,13114799493866`
 ***
-* Open AC3D (or other program which can export objects to KML file) and create the **plane (rectangle)** with the same dimensions as your map will have (in this example: 4096). Move the plane to "0, 0, 0" position. Save it to KML file.
+* Open AC3D (or other program which can export objects to KML file) and create the **plane (rectangle)** with the same dimensions as your map will have (in this example: 4096). Move the plane to "0, 0, 0" position. Click `File` → `Export` → `Google Earth KML`.
 
 ![7.png](https://abload.de/img/71ykwf.png)
+* Paste the calculated coordinates into the `Latitude` and `Longitude` fields, then click `OK` and save.
+
+![8.png](https://abload.de/img/8vajor.png)
+* Run the `confgen` script from demGenerator pack, select saved KML, then 
 
 (Page under construction)
