@@ -23,3 +23,5 @@ In this tutorial you can find out how to create the real terrain from data provi
 * Search for the interesting location and draw two lines of a certain length (e.g. ~2048 m for standard map, ~4096 m for 4x4 map, ~8192 m for 8x8 map) using ruler: west-east and north-south. They represents the map's extent.
 ![4.png](https://abload.de/img/449kf8.png)
 * Create the placemark representating the center of your map.
+
+(Page under construction)
