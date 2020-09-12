@@ -1,6 +1,6 @@
 In this tutorial you can find out how to create the `map_dem` from data provided by Slovak Geoportal.
 ### Required software/tools:
-* the demGenerator pack downloaded from this repo
+* the `demGenerator` pack downloaded from this repo
 * Python (3.6 or 3.7)
 * Google Earth Pro
 * QGIS (in this tutorial: 3.4 Madeira)
@@ -9,22 +9,22 @@ In this tutorial you can find out how to create the `map_dem` from data provided
 
 ### Step 1: Install the Python environment and required modules
 * Go to this site: https://www.python.org/downloads/release/python-379/ and download the executable installer (x86 (32-bit) or x86-64 (64-bit))
-* Run the downloaded installer, check "Add Python ... to PATH" and choose "Customize installation" (see screenshot below)
+* Run the downloaded installer, check `Add Python ... to PATH` and choose `Customize installation` (see screenshot below)
 
 ![1.png](https://abload.de/img/1j7jy5.png)
-* In the "Advanced options" screen check "Install for all users" and click "Install" (see screenshot below)
+* In the `Advanced options` screen check `Install for all users` and click `Install` (see screenshot below)
 
 ![2.png](https://abload.de/img/2mpkxa.png)
-* After installation run the "requirementsVerifier" script from the demGenerator pack; it automatically installs the required modules.
+* After installation run the `requirementsVerifier` script from the `demGenerator` pack; it automatically installs the required modules.
 
 ### Step 2: Prepare the input data
 * Make sure that the elevation data is available for area of interest for you – you can see an availability map below or [here](https://zbgis.skgeodesy.sk/mkzbgis/sk/teren)
 
 ![prehlad_lokalit_lls_njwjee.png](https://abload.de/img/prehlad_lokalit_lls_njwjee.png)
-* Run the Google Earth Pro, then search for the interesting location and draw two lines of a certain length (e.g. ~2048 m for standard map, ~4096 m for 4x4 map, ~8192 m for 8x8 map) using ruler: west-east and north-south. They represent the map's extent. Of course, you can name these lines while saving them, for example "w-e" and "n-s".
+* Run the Google Earth Pro, then search for the interesting location, draw and save two lines of a certain length (e.g. ~2048 m for standard map, ~4096 m for 4x4 map, ~8192 m for 8x8 map; in this example: ~4096 m) using ruler: west-east and north-south. They represent the map's extent. Of course, you can name these lines while saving them, for example `w-e` and `n-s`.
 
 ![4.png](https://abload.de/img/449kf8.png)
-* These lines will be in the "Temporary Places" group, save it **as KML file**:
+* These lines will be in the `Temporary Places` group, save it **as KML file**:
 
 ![5.png](https://abload.de/img/51xkmj.png)
 * Open saved KML in the text editor (like Notepad++) and calculate the average values of longitude (w-e) and latitude (n-s) – screen below.
