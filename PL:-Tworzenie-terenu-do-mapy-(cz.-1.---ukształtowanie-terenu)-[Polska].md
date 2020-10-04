@@ -21,5 +21,10 @@ __(Ten krok można pominąć, jeśli Python i wymagane biblioteki są zainstalow
 ### Krok 2.: Przygotowanie danych wejściowych
 * Uruchom Google Earth Pro, znajdź interesującą Cię lokalizację, następnie za pomocą linijki narysuj i zapisz dwa przecinające się prostopadle odcinki **o długościach zbliżonych do docelowych wymiarów mapy** (w tym przykładzie: ~4096 m): **zachód-wschód** i **północ-południe**. One będą reprezentowały zasięg terenu. Ważne jest, by te linie były rysowane zgodnie z kierunkami geograficznymi. Przy zapisie te linie możemy nazwać np. odpowiednio `w-e` i `n-s`.
 
-![3.png](https://abload.de/img/pl3mojnt.png)
-saaa
+![3.png](https://abload.de/img/pl3j7jh4.png)
+* Te odcinki znajdą się w grupie `Miejsca tymczasowe`, zapisz ją jako plik KML:
+
+![4.png](https://abload.de/img/pl4nvk5t.png)
+* Otwórz zapisany plik KML w edytorze tekstu i wylicz średnie wartości współrzędnych: szerokości i długości geograficznej:
+
+![5.png](https://abload.de/img/pl5lakrz.png)
