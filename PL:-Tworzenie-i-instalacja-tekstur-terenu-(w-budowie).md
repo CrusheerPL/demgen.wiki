@@ -36,7 +36,7 @@ Przykładowy rezultat:
 ![tx7](https://abload.de/img/tx7w4jcr.png)
 * Zapisz powstały obraz jako plik png - przyda się on przy szybkim tworzeniu pól: `Plik` -> `Wyeksportuj jako...` -> wpisz dowolną nazwę i na końcu `.png`.
 * Przeskaluj obraz do wymiarów 2048x2048, klikając `Obraz` -> `Skaluj obraz`. Następnie go zaznacz i skopiuj (`Ctrl + A`, `Ctrl + C`).
-* Otwórz paint.net, wklej skopiowany obraz (`Ctrl + V`) i kliknij `Rozszerz oszar roboczy` (o ile się pojawi okienko z nim):
+* Otwórz paint.net, wklej skopiowany obraz (`Ctrl + V`) i kliknij `Rozszerz obszar roboczy` (o ile się pojawi okienko z nim):
 
 ![tx8](https://abload.de/img/tx8n9jsb.png)
 * Kliknij `Plik` -> `Zapisz jako`..., następnie w polu `Nazwa pliku` wpisz `pda_map_H` i ustaw typ na `Powierzchnia DirectDraw (DDS)`. Kliknij `Zapisz`.
