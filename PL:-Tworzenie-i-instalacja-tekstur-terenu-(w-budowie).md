@@ -18,7 +18,32 @@ Potrzebna będzie oczywiście paczka `demGenerator`, najnowsza wersja pobrana z 
 * Pojawi się nowe okienko. Ustaw parametry zapisu na takie jak na poniższym screenie - kompresja `BC3 (liniowy, DXT5)` + mipmapy. Kliknij OK:
 
 ![tx3](https://abload.de/img/tx37xjlj.png)
-* Tak samo postępuj z kolejnymi pobranymi zdjęciami lotniczymi.
+* Tak samo postępuj z kolejnymi pobranymi zdjęciami lotniczymi. Przykładowy rezultat:
+
+![tx4](https://abload.de/img/tx4kwjos.png)
 
 ### Krok 2.: Składanie zdjęć lotniczych w jedną całość i tworzenie PDA (opcjonalnie)
-* Otwórz `orto_0` w edytorze obrazów GIMP. 
+* Otwórz `orto_0` w edytorze obrazów GIMP. Następnie zaznacz pozostałe zdjęcia i przeciągnij je do GIMPa, by je zaimportować:
+
+![tx5](https://abload.de/img/tx5bgmjqs.png)
+* Poszczególne obrazy składaj czwórkami przy użyciu narzędzia `Wyrównanie` (skrót: klawisz Q) według załączonego wzoru. Przykład jak to zrobić przedstawiono [w tym materiale video.](https://youtu.be/nCsjiH1cpAw)
+
+![dg](https://abload.de/img/dg55kmu.png)
+![tx6](https://abload.de/img/tx6rrk4s.png)
+
+Przykładowy rezultat:
+
+![tx7](https://abload.de/img/tx7w4jcr.png)
+* Zapisz powstały obraz jako plik png - przyda się on przy szybkim tworzeniu pól: `Plik` -> `Wyeksportuj jako...` -> wpisz dowolną nazwę i na końcu `.png`.
+* Przeskaluj obraz do wymiarów 2048x2048, klikając `Obraz` -> `Skaluj obraz`. Następnie go zaznacz i skopiuj (`Ctrl + A`, `Ctrl + C`).
+* Otwórz paint.net, wklej skopiowany obraz (`Ctrl + V`) i kliknij `Rozszerz oszar roboczy` (o ile się pojawi okienko z nim):
+
+![tx8](https://abload.de/img/tx8n9jsb.png)
+* Kliknij `Plik` -> `Zapisz jako`..., następnie w polu `Nazwa pliku` wpisz `pda_map_H` i ustaw typ na `Powierzchnia DirectDraw (DDS)`. Kliknij `Zapisz`.
+
+![tx9](https://abload.de/img/tx90djak.png)
+* Pojawi się nowe okienko. Ustaw parametry zapisu na takie jak na poniższym screenie - kompresja `BC1 (liniowy, DXT1)` **bez mipmap**. Kliknij OK:
+
+![tx10](https://abload.de/img/tx10wwju9.png)
+
+*CDN.*
