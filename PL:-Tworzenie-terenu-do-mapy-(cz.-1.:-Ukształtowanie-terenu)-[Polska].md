@@ -1,3 +1,5 @@
+**UWAGA: Wymagana umiejętność czytania ze zrozumieniem.**
+
 W tym poradniku dowiesz się jak utworzyć ukształtowanie terenu do mapy na podstawie danych z [polskiego Geoportalu](https://geoportal.gov.pl).
 
 Jako **przykład** posłuży mapa 4x4, tzn. o wymiarach (4096x4096) m. Równie mogą to być standardowe wymiary czy 8192x8192 lub jeszcze inne.
