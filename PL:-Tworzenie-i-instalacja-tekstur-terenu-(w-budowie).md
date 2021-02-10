@@ -1,10 +1,14 @@
 *Under Construction*
 
+***Wymagana umiejętność czytania ze zrozumieniem oraz znajomość podstaw matematyki, informatyki i tworzenia map do gier z serii Farming Simulator.***
+
 W tym poradniku dowiesz się jak utworzyć tekstury terenu ze zdjęć pobranych poprzez narzędzie demGenerator.
+
+**UWAGA:** często używane przez niektórych użytkowników określenia typu `zdjęcia satelitarne`, `zdjęcia z google`, `mapa z google`, etc. są nieprawdziwe i wprowadzają w błąd. Narzędzie `demGenerator` posiada funkcję **pobierania ortofotomap (przetworzonych zdjęć lotniczych) tylko z serwerów Geoportali poszczególnych krajów**, nie zdjęć satelitarnych.
 
 Załóżmy, że mamy już gotowy plik z konfiguracją `demGenerator_config` - jak go przygotować, dowiesz się z [tego poradnika](https://github.com/CrusheerPL/demGenerator/wiki/PL:-Tworzenie-terenu-do-mapy-(cz.-1.:-Ukszta%C5%82towanie-terenu)-%5BPolska%5D). Tak samo jest z instalacją środowiska Python.
 
-Potrzebna będzie oczywiście paczka `demGenerator`, najnowsza wersja pobrana z tego repozytorium, a także dość szybkie i stabilne połączenie internetowe. O edytorze tekstu czy GIANTS Editorze nie trzeba wspominać.
+Potrzebna będzie oczywiście paczka `demGenerator`, najnowsza wersja pobrana z tego repozytorium, a także dość szybkie i stabilne połączenie internetowe. O czystej mapie, edytorze tekstu czy GIANTS Editorze nie trzeba wspominać.
 
 ### Krok 1.: Pobieranie i obróbka zdjęć lotniczych
 * Uruchom `mapGen` i poczekaj, aż wyświetli się komunikat pozwalający na wyjście z programu klawiszem ENTER. Pamiętaj, że ilość pobranych zdjęć zależy wyłącznie od zadanych w konfiguracji wymiarów terenu - jedna tekstura ma pokryć obszar kwadratu o boku 1024 m, więc ich ilość jest równa `(l / 1024) ^ 2`, czyli `(wymiary terenu podzielone przez 1024) do kwadratu`. Pobrane zdjęcia będą się nazywały `orto_0`, `orto_1`, itd. Na przykład:
@@ -35,15 +39,17 @@ Przykładowy rezultat:
 
 ![tx7](https://abload.de/img/tx7w4jcr.png)
 * Zapisz powstały obraz jako plik png - przyda się on przy szybkim tworzeniu pól: `Plik` -> `Wyeksportuj jako...` -> wpisz dowolną nazwę i na końcu `.png`.
-* Przeskaluj obraz do wymiarów 2048x2048, klikając `Obraz` -> `Skaluj obraz`. Następnie go zaznacz i skopiuj (`Ctrl + A`, `Ctrl + C`).
+* Przeskaluj obraz do wymiarów 2048x2048, klikając `Obraz` -> `Skaluj obraz`. Następnie go zaznacz i skopiuj (`Ctrl + A`, `Ctrl + C`), upewniając się wcześniej, że jest on zawarty w tylko jednej warstwie.
 * Otwórz paint.net, wklej skopiowany obraz (`Ctrl + V`) i kliknij `Rozszerz obszar roboczy` (o ile się pojawi okienko z nim):
 
 ![tx8](https://abload.de/img/tx8n9jsb.png)
-* Kliknij `Plik` -> `Zapisz jako`..., następnie w polu `Nazwa pliku` wpisz `pda_map_H` i ustaw typ na `Powierzchnia DirectDraw (DDS)`. Kliknij `Zapisz`.
+* Kliknij `Plik` -> `Zapisz jako`..., w nowym oknie przejdź do folderu, gdzie znajduje się PDA czystej mapy (zazwyczaj w `maps`, choć nie zawsze), następnie w polu `Nazwa pliku` wpisz `pda_map_H` i ustaw typ na `Powierzchnia DirectDraw (DDS)`. Kliknij `Zapisz` i potwierdź nadpisanie pliku, o ile pojawi się o tym stosowny komunikat.
 
 ![tx9](https://abload.de/img/tx90djak.png)
 * Pojawi się nowe okienko. Ustaw parametry zapisu na takie jak na poniższym screenie - kompresja `BC1 (liniowy, DXT1)` **bez mipmap**. Kliknij OK:
 
 ![tx10](https://abload.de/img/tx10wwju9.png)
 
+### Krok 3.: Przygotowanie czystej mapy (tylko FS 13 i FS 19)
+* Wejdź do folderu `maps` znajdującego się w czystej mapie i utwórz w nim katalog `textures`.
 *CDN.*
