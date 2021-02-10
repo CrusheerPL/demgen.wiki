@@ -50,6 +50,21 @@ Przykładowy rezultat:
 
 ![tx10](https://abload.de/img/tx10wwju9.png)
 
-### Krok 3.: Przygotowanie czystej mapy (tylko FS 13 i FS 19)
-* Wejdź do folderu `maps` znajdującego się w czystej mapie i utwórz w nim katalog `textures`.
+### Krok 3.: Przygotowanie czystej mapy
+* Wejdź do folderu `maps` znajdującego się w czystej mapie. Utwórz w nim katalog `textures`, wejdź do niego i utwórz folder `terrain`.
+
+***Kolejne 2 punkty dotyczą tylko FS19 i FS13.***
+* Pobierz przeskalowane tekstury terenu [z tego linku](https://drive.google.com/drive/folders/1NKC8WcPvhpnJ9l2pQoeO3xgPuYJIWYvu?usp=sharing) (wybierz zipa odpowiadającego twojej czystej mapie).
+* Wypakuj zawartość pobranego zipa do utworzonego wcześniej folderu `maps/textures/terrain`:
+
+![tx11](https://abload.de/img/tx11yhjw9.png)
+
+![tx12](https://abload.de/img/tx12xnke6.png)
+* Przenieś utworzone w kroku 1. tekstury do wcześniej wspomnianego folderu `maps/textures/terrain`.
+* Pobierz tzw. weightmapy [z tego linku](https://drive.google.com/drive/folders/1COyLoZuiRE7ImGm1E693eDdRzxrWcV5S?usp=sharing) (wybierz zipa odpowiadającego twojej czystej mapie i jej zakładanej wielkości).
+* Wypakuj zawartość pobranego zipa do folderu, gdzie znajduje się DEM (`mapDE`, `map01`, `map` lub inny o podobnej nazwie, w zależności od wykorzystanej czystej mapy):
+
+![tx13](https://abload.de/img/tx13mwkrk.png)
+* Otwórz w przeglądarce plik XML z dodatkowymi linijkami do i3d mapy, odpowiedni do wersji FS i wielkości mapy - te wszystkie znajdują się [tutaj](https://drive.google.com/drive/folders/1UUsGsC9NHkGyQFB7gDF43-aNYnmoKgYe?usp=sharing).
+
 *CDN.*
