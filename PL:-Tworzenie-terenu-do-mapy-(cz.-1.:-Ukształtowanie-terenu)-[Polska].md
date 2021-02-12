@@ -1,4 +1,4 @@
-**UWAGA: Wymagana umiejętność czytania ze zrozumieniem.**
+**UWAGA: Wymagana umiejętność czytania ze zrozumieniem oraz znajomość podstaw matematyki, informatyki i tworzenia map do gier z serii Farming Simulator.**
 
 W tym poradniku dowiesz się jak utworzyć ukształtowanie terenu do mapy na podstawie danych z [polskiego Geoportalu](https://geoportal.gov.pl).
 
