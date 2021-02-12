@@ -76,6 +76,8 @@ Przykładowy rezultat:
 
 ![96](https://abload.de/img/96yuj1z.png)
 
-I w tym momencie zdjęcia lotnicze powinny się pojawić na powierzchni terenu i w GE, i w grze.
+**I w tym momencie zdjęcia lotnicze powinny się pojawić na powierzchni terenu i w GE, i w grze.**
 
 *Poradnik by Crusheer - ukończono 2021-02-13 00:22*
+
+*Autor ma prawo do wprowadzania w przyszłości zmian redakcyjnych.*
