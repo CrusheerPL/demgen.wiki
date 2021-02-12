@@ -1,5 +1,3 @@
-*Under Construction*
-
 ***Wymagana umiejętność czytania ze zrozumieniem oraz znajomość podstaw matematyki, informatyki i tworzenia map do gier z serii Farming Simulator.***
 
 W tym poradniku dowiesz się jak utworzyć tekstury terenu ze zdjęć pobranych poprzez narzędzie demGenerator.
