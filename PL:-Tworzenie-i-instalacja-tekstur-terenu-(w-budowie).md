@@ -66,5 +66,16 @@ Przykładowy rezultat:
 
 ![tx13](https://abload.de/img/tx13mwkrk.png)
 * Otwórz w przeglądarce plik XML z dodatkowymi linijkami do i3d mapy, odpowiedni do wersji FS i wielkości mapy - te wszystkie znajdują się [tutaj](https://drive.google.com/drive/folders/1UUsGsC9NHkGyQFB7gDF43-aNYnmoKgYe?usp=sharing).
+* Otwórz w edytorze tekstu (np. Notepad++) i3d mapy. Wklej w odpowiednie miejsca linijki z otwartego pliku XML. Zapisz plik. **Nie zapomnij o dostosowaniu wklejonych ścieżek do plików weightmap (**`orthoXX_weight`**), by zgadzały się ze stanem faktycznym!**
 
-*CDN.*
+***Kolejny punkt dotyczy wyłącznie FS 19.***
+* W tym samym i3d mapy dalej otwartym w edytorze tekstu usuń `$data/maps/` ze ścieżek prowadzących do tekstur terenu (`$data/maps/textures/terrain/`, z wyjątkiem tych z dopisanym dalej `ground/`). Rezultat powinien być mniej więcej taki jak na poniższym screenie (ułożenie ścieżek może być różne). Oczywiście zapisz plik.
+
+![tx14](https://abload.de/img/tx14tlj2i.png)
+* Usuń pliki z nazwami kończącymi się na `.cache` (jeśli są) z folderu, gdzie znajduje się i3d mapy:
+
+![96](https://abload.de/img/96yuj1z.png)
+
+I w tym momencie zdjęcia lotnicze powinny się pojawić na powierzchni terenu i w GE, i w grze.
+
+*Poradnik by Crusheer - ukończono 2021-02-13 00:22*
