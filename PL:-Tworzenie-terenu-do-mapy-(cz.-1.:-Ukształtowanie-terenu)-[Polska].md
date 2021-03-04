@@ -57,4 +57,4 @@ W tym przykładzie:
 
 Tworzenie i implementację tekstur terenu możesz zobaczyć w pierwszej wersji poradnika na YouTube: https://youtu.be/4WGZ4wCk-Es?t=19m35s
 
-**Tutorial by CrusheerPL – data ostatniej edycji: 2020-10-04**
+**Tutorial by CrusheerPL – data ostatniej edycji: 2021-03-04**
