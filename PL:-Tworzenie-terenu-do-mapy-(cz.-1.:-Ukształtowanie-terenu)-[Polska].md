@@ -38,7 +38,7 @@ W tym przykładzie:
 * Uruchom AC3D (lub inny program z możliwością zapisu modeli do formatu KML) i utwórz płaszczyznę (`plane` / `rect` / `rectangle`) [1, 2]. Umieść ją w pozycji `(0, 0, 0)` [3] i ustaw jej wymiary na te, jakie docelowo ma mieć mapa [4] (w tym przykładzie: 4096x4096 m). Następnie wyeksportuj ten obiekt do pliku KML [5]:
 
 ![6.png](https://abload.de/img/pl6o8kd5.png) ![7.png](https://abload.de/img/pl7vfk3i.png)
-* W nowym okienku do pól `Latitude` i `Longitude` wklej wyliczone wartości współrzędnych:
+* W nowym okienku do pól `Latitude` i `Longitude` wklej wyliczone wartości współrzędnych **(Uwaga: zanim to zrobisz, zamień przecinki na kropki, jeśli są!)**:
 
 ![8.png](https://abload.de/img/pl86hkrl.png)
 * Uruchom skrypt `confgen` z paczki `demGenerator`, wybierz zapisany plik KML, wprowadź kod kraju (`PL`), docelowe wymiary mapy (w tym przykładzie: `4096`), rozdzielczość terenu (`2`) i ilość kafelków (4^n, np. `1` czy `4`). Gdy skończysz, powinien się zapisać plik `demGenerator_config`.
