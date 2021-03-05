@@ -55,6 +55,6 @@ W tym przykładzie:
 **UWAGA:** czasami może być tak (zwłaszcza po godzinie 17:00), że pasek postępu nie porusza się - jeśli w tym samym czasie obserwujesz nagłe zwiększenie aktywności sieci (w zakresie odbierania), znaczy to, że zadziałało zabezpieczenie serwera. Gdy tak będzie, spróbuj następnego dnia, najlepiej w godzinach przed- i popołudniowych (ale przed godziną 17:00).
 ### Krok 4.: Uruchom `demGenerator_mod3`, aby wygenerować DEM z pobranych danych.
 
-Tworzenie i implementację tekstur terenu możesz zobaczyć w pierwszej wersji poradnika na YouTube: https://youtu.be/4WGZ4wCk-Es?t=19m35s
+Tworzenie i implementację tekstur terenu możesz zobaczyć w drugiej części poradnika (https://github.com/CrusheerPL/demGenerator/wiki/PL:-Tworzenie-terenu-do-mapy-(cz.-2.:-Tekstury-terenu)) lub w starej wersji na YouTube: https://youtu.be/4WGZ4wCk-Es?t=19m35s
 
-**Tutorial by CrusheerPL – data ostatniej edycji: 2021-03-04**
+**Tutorial by CrusheerPL – data ostatniej edycji: 2021-03-06**
