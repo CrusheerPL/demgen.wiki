@@ -44,5 +44,11 @@
     - Sprawdź czy ścieżki do plików zadeklarowane w i3d mapy pokrywają się z ich rzeczywistą lokalizacją. **OGLĄDANIE/CZYTANIE PORADNIKÓW ZE ZROZUMIENIEM JEST BARDZO WAŻNE!!!**
 10. *Mam problem z DemGenerator_mod 3[/mapGen/weightMaps] po odpaleniu pojawia się konsola i znika*
     - https://github.com/OlafenwaMoses/ImageAI/issues/171
+11. *W GE mam takie błędy: `Error: Failed to load terrain distance texture`*
+    - W i3d mapy we wklejonych linijkach "layer" musisz zmienić w distanceMapId z "YY" na "4".
+12. *[...] i3d edytowane, a przy wejściu w edytor mam biały ekran po czym program się wyłącza*
+    - Zwróć uwagę na ścieżki z poniższego screena, ma być tak jak pokazano:
+
+![34](https://abload.de/img/34p0ks2.png)
 ***
 Autor ma prawo do nanoszenia poprawek redakcyjnych i dodawania kolejnych punktów do sekcji FAQ.
