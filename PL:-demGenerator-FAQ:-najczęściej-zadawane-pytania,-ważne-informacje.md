@@ -55,7 +55,7 @@
 
 13. *Błąd wygląda tak, że po odpaleniu GE mapa jest płaska, [...] żadnych wzniesień*
     - Sprawdź, czy zastąpiłeś plik map_dem tym utworzonym poprzez demGenerator. Jeśli tak, a problem nie ustąpił:
-    - Sprawdź plik konfiguracyjny `demGenerator_config` - wszystkie zapisane wartości rzędnych muszą być różne.
+    - Sprawdź plik konfiguracyjny `demGenerator_config` - wszystkie zapisane wartości współrzędnych muszą być różne.
     - Sprawdź wymiary płaszczyzny utworzonej w AC3D i zapisanej tam do pliku .kml.
 ***
 Autor ma prawo do nanoszenia poprawek redakcyjnych i dodawania kolejnych punktów do sekcji FAQ.
