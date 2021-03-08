@@ -1,5 +1,7 @@
 **UWAGA: Wymagana umiejętność czytania ze zrozumieniem oraz znajomość podstaw matematyki, informatyki i tworzenia map do gier z serii Farming Simulator.**
 
+Zanim zadasz pytanie, przeczytaj FAQ: https://github.com/CrusheerPL/demGenerator/wiki/PL:-demGenerator-FAQ:-najcz%C4%99%C5%9Bciej-zadawane-pytania,-wa%C5%BCne-informacje
+
 W tym poradniku dowiesz się jak utworzyć ukształtowanie terenu do mapy na podstawie danych z [polskiego Geoportalu](https://geoportal.gov.pl).
 
 Jako **przykład** posłuży mapa 4x4, tzn. o wymiarach (4096x4096) m. Równie mogą to być standardowe wymiary czy 8192x8192 lub jeszcze inne.
