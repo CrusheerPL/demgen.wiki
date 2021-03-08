@@ -1,5 +1,7 @@
 ***Wymagana umiejętność czytania ze zrozumieniem oraz znajomość podstaw matematyki, informatyki i tworzenia map do gier z serii Farming Simulator.***
 
+Zanim zadasz pytanie, przeczytaj FAQ: https://github.com/CrusheerPL/demGenerator/wiki/PL:-demGenerator-FAQ:-najcz%C4%99%C5%9Bciej-zadawane-pytania,-wa%C5%BCne-informacje
+
 W tym poradniku dowiesz się jak utworzyć tekstury terenu ze zdjęć pobranych poprzez narzędzie demGenerator.
 
 **UWAGA:** często używane przez niektórych użytkowników określenia typu `zdjęcia satelitarne`, `zdjęcia z google`, `mapa z google`, etc. są nieprawdziwe i wprowadzają w błąd. Narzędzie `demGenerator` posiada funkcję **pobierania ortofotomap (przetworzonych zdjęć lotniczych) tylko z serwerów Geoportali poszczególnych krajów**, nie zdjęć satelitarnych.
