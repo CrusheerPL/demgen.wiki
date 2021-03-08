@@ -41,7 +41,9 @@
 8. *Dlaczego w dem generatorze nie generuje mi się topo i shad?*
     - To nieistotne, jedno i drugie można usunąć, w niczym nie będzie to potrzebne.
 9. *[...] gdy włączam mapę albo txt podloża udim albo czarne*
-    - Sprawdź czy ścieżki do plików zadeklarowane w i3d mapy pokrywają się z ich rzeczywistą lokalizacją. **OGLĄDANIE/CZYTANIE PORADNIKÓW ZE ZROZUMIENIEM JEST BARDZO WAŻNE!!!**
+    - Sprawdź czy ścieżki do plików zadeklarowane w i3d mapy pokrywają się z ich rzeczywistą lokalizacją.
+    - Sprawdź lokalizację i nazwy zapisanych przez siebie tekstur `ortho.._diffuse`.
+    - Sprawdź lokalizację pobranych tekstur terenu.
 10. *Mam problem z DemGenerator_mod 3[/mapGen/weightMaps] po odpaleniu pojawia się konsola i znika*
     - https://github.com/OlafenwaMoses/ImageAI/issues/171
 11. *W GE mam takie błędy: `Error: Failed to load terrain distance texture`*
@@ -50,5 +52,10 @@
     - Zwróć uwagę na ścieżki z poniższego screena, ma być tak jak pokazano:
 
 ![34](https://abload.de/img/34p0ks2.png)
+
+13. *Błąd wygląda tak, że po odpaleniu GE mapa jest płaska, [...] żadnych wzniesień*
+    - Sprawdź, czy zastąpiłeś plik map_dem tym utworzonym poprzez demGenerator. Jeśli tak, a problem nie ustąpił:
+    - Sprawdź plik konfiguracyjny `demGenerator_config` - wszystkie zapisane wartości rzędnych muszą być różne.
+    - Sprawdź wymiary płaszczyzny utworzonej w AC3D i zapisanej tam do pliku .kml.
 ***
 Autor ma prawo do nanoszenia poprawek redakcyjnych i dodawania kolejnych punktów do sekcji FAQ.
