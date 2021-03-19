@@ -49,14 +49,23 @@ W tym przykładzie:
 * Uruchom skrypt `demGenerator_mod1` i poczekaj chwilę. Rezultat:
 
 ![10.png](https://abload.de/img/10gdj46.png)
-### Krok 3.: Pobieranie danych wysokoścowych
+### Krok 3.: Pobieranie danych wysokoścowych i generowanie DEM
 * Uruchom skrypt `demGenerator_mod2`. Wprowadź `y`, aby pobrać dane dla wszystkich kafelków. Poczekaj, aż pobieranie się skończy. Rezultat:
 
 ![19.png](https://abload.de/img/19v5j07.png)
 
 **UWAGA:** czasami może być tak (zwłaszcza po godzinie 17:00), że pasek postępu nie porusza się - jeśli w tym samym czasie obserwujesz nagłe zwiększenie aktywności sieci (w zakresie odbierania), znaczy to, że zadziałało zabezpieczenie serwera. Gdy tak będzie, spróbuj następnego dnia, najlepiej w godzinach przed- i popołudniowych (ale przed godziną 17:00).
-### Krok 4.: Uruchom `demGenerator_mod3`, aby wygenerować DEM z pobranych danych.
+* Uruchom `demGenerator_mod3`, aby wygenerować DEM z pobranych danych. Zwróć uwagę na pojawiającą się w oknie konsoli wartość `height scale`:
 
-Tworzenie i implementację tekstur terenu możesz zobaczyć w drugiej części poradnika (https://github.com/CrusheerPL/demGenerator/wiki/PL:-Tworzenie-terenu-do-mapy-(cz.-2.:-Tekstury-terenu)) lub w starej wersji na YouTube: https://youtu.be/4WGZ4wCk-Es?t=19m35s
+![mod3](https://abload.de/img/21368jje.png)
+* Jeśli wcześniej wspomniany parametr `height scale` będzie miał wartość inną niż 255:
+  * otwórz plik i3d mapy w GE, zaznacz w oknie `Scenegraph` indeks `terrain`, a w oknie `Attributes` przejdź do zakładki `Terrain` i zmień wartość parametru `Height Scale` na tę, jaka się pojawiła podczas działania `_mod3`, następnie zapisz i zamknij GE:
 
-**Tutorial by CrusheerPL – data ostatniej edycji: 2021-03-06**
+  ![ge](https://abload.de/img/2149bjwr.png)
+  * **lub** otwórz plik i3d mapy w edytorze tekstu, znajdź `<TerrainTransformGroup`, w tej linii odszukaj parametr `heightScale` i zmień jego wartość na tę, jaka się pojawiła podczas działania `_mod3`, następnie zapisz tak zedytowane i3d:
+
+  ![np](https://abload.de/img/214e8kj9.png)
+
+Tworzenie i implementację tekstur terenu możesz zobaczyć w drugiej części poradnika (https://github.com/CrusheerPL/demGenerator/wiki/PL:-Tworzenie-terenu-do-mapy-(cz.-2.:-Tekstury-terenu))
+
+**Tutorial by Crusheer – data ostatniej edycji: 2021-03-19**
