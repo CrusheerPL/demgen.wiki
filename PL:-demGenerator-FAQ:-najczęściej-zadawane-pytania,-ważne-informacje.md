@@ -42,7 +42,7 @@
     - To nieistotne, jedno i drugie można usunąć, w niczym nie będzie to potrzebne.
 9. *[...] gdy włączam mapę albo txt podloża udim albo czarne*
     - Sprawdź czy ścieżki do plików zadeklarowane w i3d mapy pokrywają się z ich rzeczywistą lokalizacją.
-    - Sprawdź lokalizację i nazwy zapisanych przez siebie tekstur `ortho.._diffuse`.
+    - Sprawdź lokalizację i nazwy zapisanych przez siebie tekstur `ortho.._diffuse`, a także czy są one prawidłowo zapisane (kompresja DXT5 z mipmapami).
     - Sprawdź lokalizację pobranych tekstur terenu.
 10. *Mam problem z DemGenerator_mod 3[/mapGen/weightMaps] po odpaleniu pojawia się konsola i znika*
     - https://github.com/OlafenwaMoses/ImageAI/issues/171
