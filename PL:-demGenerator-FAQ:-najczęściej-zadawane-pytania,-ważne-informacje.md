@@ -31,7 +31,7 @@
 3. *Chcę odpalić demGenerator_mod1 i ta konsola odpala się i po dosłownie pół sekundy się zamyka.*
     - Zalecane uruchomienie programu `confgen`, szczegóły w 1. części poradnika.
 4. `Do you want to process all 'xy_*.txt' files from 'demGen_data' directory? (y/n)` *po odpaleniu dem generator mod 2 wyświetla mi się taki komunikat zamiast Tile number. jaka jest tego przyczyna?*
-    - https://github.com/CrusheerPL/demGenerator/wiki/PL:-Tworzenie-terenu-do-mapy-(cz.-1.:-Ukszta%C5%82towanie-terenu)-%5BPolska%5D#krok-3-pobieranie-danych-wysoko%C5%9Bcowych
+    - https://github.com/CrusheerPL/demGenerator/wiki/PL:-Tworzenie-terenu-do-mapy-(cz.-1.:-Ukszta%C5%82towanie-terenu)-%5BPolska%5D#krok-3-pobieranie-danych-wysoko%C5%9Bciowych-i-generowanie-dem
 5. *Czy da się zrobić teren o większych wymiarach, np. 4x4 lub 8x8?*
     - W poradnikach wymiary żądanych terenów są podawane **wyłącznie jako przykłady** (bo bez przykładu nie można go (poradnik, nie teren) zrealizować (napisać/nagrać)). Więc **tak**, z tym że trzeba pamiętać o tym, że wymiary muszą być potęgą liczby 2, a rozdzielczość jest stała (2 m/px).
 6. *[Czy ten poradnik] działa do [FS] 17?*
