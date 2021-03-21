@@ -49,7 +49,7 @@ W tym przykładzie:
 * Uruchom skrypt `demGenerator_mod1` i poczekaj chwilę. Rezultat:
 
 ![10.png](https://abload.de/img/10gdj46.png)
-### Krok 3.: Pobieranie danych wysokoścowych i generowanie DEM
+### Krok 3.: Pobieranie danych wysokościowych i generowanie DEM
 * Uruchom skrypt `demGenerator_mod2`. Wprowadź `y`, aby pobrać dane dla wszystkich kafelków. Poczekaj, aż pobieranie się skończy. Rezultat:
 
 ![19.png](https://abload.de/img/19v5j07.png)
