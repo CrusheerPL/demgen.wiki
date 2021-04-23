@@ -85,4 +85,4 @@ Result:
 
 Creation and implementation of terrain textures you can see on the demGenerator tutorial on YouTube: https://youtu.be/4WGZ4wCk-Es?t=19m35s
 
-**Tutorial by CrusheerPL – latest revision: 2020-09-12**
+**Tutorial by CrusheerPL – latest revision: 2021-04-23**
