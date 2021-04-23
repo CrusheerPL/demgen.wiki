@@ -20,7 +20,7 @@ In this tutorial you can find out how to create the `map_dem` from data provided
 ### Step 2: Prepare the input data
 * Make sure that the elevation data is available for area of interest for you – you can see an availability map below or [here](https://zbgis.skgeodesy.sk/mkzbgis/sk/teren)
 
-![prehlad_lokalit_lls_njwjee.png](https://abload.de/img/prehlad_lokalit_lls_njwjee.png)
+![prehlad_lokalit_lls_njwjee.png](https://www.geoportal.sk/images/zbgis/lls/prehlad_lokalit_lls_na_poskytovanie.png)
 * Run the Google Earth Pro, then search for the interesting location, draw and save two lines of a certain length (e.g. ~2048 m for standard map, ~4096 m for 4x4 map, ~8192 m for 8x8 map; in this example: ~4096 m) using ruler: west-east and north-south. They represent the map's extent. Of course, you can name these lines while saving them, for example `w-e` and `n-s`.
 
 ![4.png](https://abload.de/img/449kf8.png)
