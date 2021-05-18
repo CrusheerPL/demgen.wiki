@@ -65,7 +65,8 @@ W tym przykładzie:
   * **lub** otwórz plik i3d mapy w edytorze tekstu, znajdź `<TerrainTransformGroup`, w tej linii odszukaj parametr `heightScale` i zmień jego wartość na tę, jaka się pojawiła podczas działania `_mod3`, następnie zapisz tak zedytowane i3d:
 
   ![np](https://abload.de/img/214e8kj9.png)
+* Podmień `map_dem` z folderu `mapDE` (lub o podobnej nazwie) z tym utworzonym w tym poradniku (map_dem_8). Pamiętaj o dostosowaniu nazwy pliku.
 
 Tworzenie i implementację tekstur terenu możesz zobaczyć w drugiej części poradnika (https://github.com/CrusheerPL/demGenerator/wiki/PL:-Tworzenie-terenu-do-mapy-(cz.-2.:-Tekstury-terenu))
 
-**Tutorial by Crusheer – data ostatniej edycji: 2021-03-19**
+**Tutorial by Crusheer – data ostatniej edycji: 2021-05-18**
