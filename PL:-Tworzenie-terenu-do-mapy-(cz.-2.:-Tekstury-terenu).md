@@ -1,3 +1,5 @@
+**UWAGA: PONIŻSZY PORADNIK NIE DOTYCZY FS 22! PO WERSJĘ DO TEJ GRY ZAPRASZAM TUTAJ: https://youtu.be/J8g9kKwJLQw**
+
 ***Wymagana umiejętność czytania ze zrozumieniem oraz znajomość podstaw matematyki, informatyki i tworzenia map do gier z serii Farming Simulator.***
 
 Zanim zadasz pytanie, przeczytaj FAQ: https://github.com/CrusheerPL/demGenerator/wiki/PL:-demGenerator-FAQ:-najcz%C4%99%C5%9Bciej-zadawane-pytania,-wa%C5%BCne-informacje
