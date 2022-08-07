@@ -1,4 +1,6 @@
 :toc:
+- https://github.com/CrusheerPL/demGenerator/wiki/Wiki-archive-(archiwum-Wiki)[demgen Wiki archive (archiwum)]
+
 .[PL] Spis treści
 - Instalacja i pierwsze uruchomienie
 - GUI, log (plik dziennika)
