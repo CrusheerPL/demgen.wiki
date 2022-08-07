@@ -9,6 +9,7 @@
 - Tworzenie tekstur terenu
 - Informacje o programie
 
+[%hardbreaks]
 .[EN] Contents
 - Installation & first run
 - GUI overview & log file
