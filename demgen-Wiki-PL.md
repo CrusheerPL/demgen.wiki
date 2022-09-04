@@ -1,12 +1,12 @@
 Oto polskie wiki do programu **demgen**.
 
 **Spis treści:**
-1. Instalacja
-2. Obsługa programu
-    * Tworzenie, otwieranie i zapisywanie konfiguracji
-    * Generowanie ukształtowania terenu (DEM i obiekty 3D)
-    * Tworzenie i implementacja tekstur terenu
-3. Informacje o programie
+1. [[Instalacja|demgen-Wiki-PL#instalacja]]
+2. [[Obsługa programu|demgen-Wiki-PL#obsługa-programu]]
+    * [[Tworzenie, otwieranie i zapisywanie konfiguracji|demgen-Wiki-PL#tworzenie-otwieranie-i-zapisywanie-konfiguracji]]
+    * [[Generowanie ukształtowania terenu (DEM i obiekty 3D)|demgen-Wiki-PL#generowanie-ukształtowania-terenu-dem-i-obiekty-3d]]
+    * [[Tworzenie i implementacja tekstur terenu|demgen-Wiki-PL#tworzenie-i-implementacja-tekstur-terenu]]
+3. [[Informacje o programie|demgen-Wiki-PL#informacje-o-programie]]
 
 ## Instalacja
 Program można zainstalować na dwa sposoby:
@@ -66,7 +66,7 @@ Po kliknięciu opcji `Tak` należy wskazać lokalizację, w której mają być s
 
 Tak wygląda główne okno aplikacji:
 
-![wiki_pl_02.png](https://abload.de/img/wiki_pl_037qcmn.png)
+![wiki_pl_03.png](https://abload.de/img/wiki_pl_03god0a.png)
 
 ---
 
