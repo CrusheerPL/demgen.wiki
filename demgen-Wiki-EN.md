@@ -1,12 +1,12 @@
 This is English wiki for **demgen**.
 
 **Contents:**
-1. Installation
-2. Program operation
-    * Creating, opening and saving the configuration
-	* Landform generation (DEM & 3D objects)
-	* Creation and implementation of terrain textures
-3. About demgen
+1. [[Installation|demgen-Wiki-EN#installation]]
+2. [[Program operation|demgen-Wiki-EN#program-operation]]
+    * [[Creating, opening and saving the configuration|demgen-Wiki-EN#creating-opening-and-saving-the-configuration]]
+	* [[Landform generation (DEM & 3D objects)|demgen-Wiki-EN#landform-generation-dem--3d-objects]]
+	* [[Creation and implementation of terrain textures|demgen-Wiki-EN#creation-and-implementation-of-terrain-textures]]
+3. [[About demgen|demgen-Wiki-EN#about-demgen]]
 
 ## Installation
 Program can be installed in two ways:
@@ -66,7 +66,7 @@ If you clicked `Yes`, you should indicate the location where the required files 
 
 This screenshot presents an appearance of main app window:
 
-![wiki_en_03.png](https://abload.de/img/wiki_en_034meco.png)
+![wiki_en_03.png](https://abload.de/img/wiki_en_03vpc64.png)
 
 ---
 
