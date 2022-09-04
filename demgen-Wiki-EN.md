@@ -74,7 +74,7 @@ This screenshot presents an appearance of main app window:
 
 To input the necessary data you should enter desired value in the appropriate field and press ENTER (or Tab if you want to go to the next field).
 
-To check the location of area of your interest on the map, you can click `Open KML` - the Google Earth Pro will be open (if installed) with generated plane. You can correct entered data to achieve the desired result.
+To check the location of area of your interest on the map, you can click `Open KML` - the G**gle Earth Pro will be open (if installed) with generated plane. You can correct entered data to achieve the desired result.
 
 Created in that way configuration can be saved as XML file with any name - press `Save configuration` to do this.
 
