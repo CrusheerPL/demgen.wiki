@@ -74,7 +74,7 @@ Tak wygląda główne okno aplikacji:
 
 Wprowadzanie potrzebnych danych jest bardzo łatwe - wystarczy wpisać żądaną wartość w odpowiednim polu i wcisnąć ENTER (lub Tab, jeśli chcesz przejść do kolejnego pola).
 
-Aby sprawdzić umiejscowienie obszaru zainteresowania na mapie, należy kliknąć w przycisk `Otwórz KML` - jeżeli został zainstalowany program Google Earth Pro, zostanie on otwarty wraz z utworzoną płaszczyzną. Gdy zajdzie potrzeba, można do woli nanosić poprawki do wprowadzonych danych aż do osiągnięcia pożądanego rezultatu.
+Aby sprawdzić umiejscowienie obszaru zainteresowania na mapie, należy kliknąć w przycisk `Otwórz KML` - jeżeli został zainstalowany program G**gle Earth Pro, zostanie on otwarty wraz z utworzoną płaszczyzną. Gdy zajdzie potrzeba, można do woli nanosić poprawki do wprowadzonych danych aż do osiągnięcia pożądanego rezultatu.
 
 Powstałą w ten sposób konfigurację można bez przeszkód zapisać jako plik XML o dowolnej nazwie, by móc jej użyć w przyszłości lub podzielić się nią z innymi - do tego służy przycisk `Zapisz konfigurację`.
 
