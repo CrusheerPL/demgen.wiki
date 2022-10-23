@@ -10,7 +10,7 @@ Oto polskie wiki do programu **demgen**.
 
 ## Instalacja
 Program można zainstalować na dwa sposoby:
-* [pobranie archiwum ZIP ze strony Releases](https://github.com/CrusheerPL/demgen/releases) i wypakowanie go do dowolnego folderu (opcja najprostsza i dla każdego)
+* [pobranie archiwum ZIP ***demgen-1.0.0.zip*** ze strony Releases](https://github.com/CrusheerPL/demgen/releases) i wypakowanie go do dowolnego folderu (opcja najprostsza i dla każdego)
 * zbudowanie pliku wykonywalnego z kodu źródłowego (dla użytkowników zaawansowanych).
 
 **Instrukcja instalacji z kodu źródłowego:**
