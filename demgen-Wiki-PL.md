@@ -11,7 +11,7 @@ Oto polskie wiki do programu **demgen**.
 ## Instalacja
 Program można zainstalować na dwa sposoby:
 * [pobranie archiwum ZIP ***demgen-1.0.0.zip*** ze strony Releases](https://github.com/CrusheerPL/demgen/releases) i wypakowanie go do dowolnego folderu (opcja najprostsza i dla każdego)
-* zbudowanie pliku wykonywalnego z kodu źródłowego (dla użytkowników zaawansowanych).
+* zbudowanie pliku wykonywalnego z kodu źródłowego (dla użytkowników zaawansowanych - instrukcja poniżej).
 
 **Instrukcja instalacji z kodu źródłowego:**
 1. Zainstalować ostatnią obsługiwaną przez system wersję programu Visual Studio (min. 2017) wraz z kompilatorem języka C i Windows SDK
