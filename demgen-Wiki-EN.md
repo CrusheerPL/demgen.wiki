@@ -10,7 +10,7 @@ This is English wiki for **demgen**.
 
 ## Installation
 Program can be installed in two ways:
-* by [downloading the ZIP from Releases page](https://github.com/CrusheerPL/demgen/releases) and extracting it anywhere (easiest and for everyone)
+* by [downloading the `demgen-1.0.0` ZIP file from Releases page](https://github.com/CrusheerPL/demgen/releases) and extracting it anywhere (easiest and for everyone)
 * by building an executable from source code (for advanced users).
 
 **How to build from source code:**
