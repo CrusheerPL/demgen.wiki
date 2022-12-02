@@ -202,11 +202,20 @@ Usuń pliki z nazwami kończącymi się na `.cache` (jeśli są) z folderu, gdzi
 W tym momencie tekstury ze zdjęć lotniczych powinny być widoczne w GIANTS Editor, jak i w FS.
 
 ## Informacje o programie
-**Wersja:** 1.0.0.  
+**Wersja:** 1.0.1.  
 **Autorzy:**
 * główny kod programu, przekład funkcji 'wgs84_to_sjtsk' na język Python, ikona: crpl - Licencja BSD 3-Clause
 * oryginalny kod źródłowy funkcji 'wgs84_to_sjtsk' w języku JavaScript: Tomáš Pecina (tomas@pecina.cz), https://www.pecina.cz/krovak.html
 
+### Dziennik zmian
+**v1.0.1 (2022-12-02):**
+* poprawiono interpretację wprowadzanych współrzędnych w formacie "stopnie, minuty, sekundy" bez uwzględnienia kierunku (N/S, E/W)
+* PL: zmieniono adres usługi pobierania zdjęć lotniczych, dotychczas używany powróci wraz z dodaniem odpowiedniej funkcji do programu
+
+**v1.0.0 (2022-09-04):**
+* pierwsze wydanie
+
+----
 Generowane przez program pliki są opracowaniami publicznie dostępnych danych (produkty lotniczego skanowania laserowego oraz zdjęcia) pochodzących z niniejszych instytucji:
 * Polska: Główny Urząd Geodezji i Kartografii (GUGiK) - https://www.gov.pl/web/gugik, https://geoportal.gov.pl/
 * Czechy: Czech Office for Surveying, Mapping and Cadastre (Český úřad zeměměřický a katastrální, ČÚZK) - https://cuzk.cz/, https://geoportal.cuzk.cz/
