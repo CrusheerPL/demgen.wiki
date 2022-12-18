@@ -6,7 +6,8 @@ Oto polskie wiki do programu **demgen**.
     * [[Tworzenie, otwieranie i zapisywanie konfiguracji|demgen-Wiki-PL#tworzenie-otwieranie-i-zapisywanie-konfiguracji]]
     * [[Generowanie ukształtowania terenu (DEM i obiekty 3D)|demgen-Wiki-PL#generowanie-ukształtowania-terenu-dem-i-obiekty-3d]]
     * [[Tworzenie i implementacja tekstur terenu|demgen-Wiki-PL#tworzenie-i-implementacja-tekstur-terenu]]
-3. [[Informacje o programie|demgen-Wiki-PL#informacje-o-programie]]
+3. [[Rozwiązywanie problemów|demgen-Wiki-PL#rozwiązywanie-problemów]]
+4. [[Informacje o programie|demgen-Wiki-PL#informacje-o-programie]]
 
 ## Instalacja
 Program można zainstalować na dwa sposoby:
@@ -200,6 +201,16 @@ Usuń pliki z nazwami kończącymi się na `.cache` (jeśli są) z folderu, gdzi
 ![96.png](https://abload.de/img/96yuj1z.png)
 
 W tym momencie tekstury ze zdjęć lotniczych powinny być widoczne w GIANTS Editor, jak i w FS.
+
+## Rozwiązywanie problemów
+
+**Uwaga: lista aktualizowana na bieżąco.**
+
+1. *Po uruchomieniu `demgen.exe` nic się nie dzieje, nie pojawia się żadne okno.*
+  - Program utknął na etapie pobierania `texconv.exe` (który nie został uwzględniony w assetach do grudniowego wydania [DirectXTex](https://github.com/microsoft/DirectXTex/releases)) - pobierz ten plik ręcznie z innej dostępnej wersji (np. [z wydania October 2022 pod tym linkiem](https://github.com/microsoft/DirectXTex/releases/download/oct2022/texconv.exe)), przenieś do katalogu z programem demgen i uruchom jeszcze raz.
+
+2. *Brak tekstur terenu w folderze `textures`.*
+  - upewnij się, że w ścieżce do folderu, do którego mają być zapisywane dane, nie ma znaków diakrytycznych (typu `ę`, `ś`, `ą`, `ć`, `ż`). Problem z ich interpretacją występuje w chyba każdym programie ze studia GIANTS.
 
 ## Informacje o programie
 **Wersja:** 1.0.1.  
