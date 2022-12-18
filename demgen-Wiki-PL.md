@@ -207,10 +207,10 @@ W tym momencie tekstury ze zdjęć lotniczych powinny być widoczne w GIANTS Edi
 **Uwaga: lista aktualizowana na bieżąco.**
 
 1. *Po uruchomieniu `demgen.exe` nic się nie dzieje, nie pojawia się żadne okno.*
-  - Program utknął na etapie pobierania `texconv.exe` (który nie został uwzględniony w assetach do grudniowego wydania [DirectXTex](https://github.com/microsoft/DirectXTex/releases)) - pobierz ten plik ręcznie z innej dostępnej wersji (np. [z wydania October 2022 pod tym linkiem](https://github.com/microsoft/DirectXTex/releases/download/oct2022/texconv.exe)), przenieś do katalogu z programem demgen i uruchom jeszcze raz.
+    - Program utknął na etapie pobierania `texconv.exe` (który nie został uwzględniony w assetach do grudniowego wydania [DirectXTex](https://github.com/microsoft/DirectXTex/releases)) - pobierz ten plik ręcznie z innej dostępnej wersji (np. [z wydania October 2022 pod tym linkiem](https://github.com/microsoft/DirectXTex/releases/download/oct2022/texconv.exe)), przenieś do katalogu z programem demgen i uruchom jeszcze raz.
 
 2. *Brak tekstur terenu w folderze `textures`.*
-  - upewnij się, że w ścieżce do folderu, do którego mają być zapisywane dane, nie ma znaków diakrytycznych (typu `ę`, `ś`, `ą`, `ć`, `ż`). Problem z ich interpretacją występuje w chyba każdym programie ze studia GIANTS.
+    - upewnij się, że w ścieżce do folderu, do którego mają być zapisywane dane, nie ma znaków diakrytycznych (typu `ę`, `ś`, `ą`, `ć`, `ż`). Problem z ich interpretacją występuje w chyba każdym programie ze studia GIANTS (od którego pochodzi Texture Tool).
 
 ## Informacje o programie
 **Wersja:** 1.0.1.  
