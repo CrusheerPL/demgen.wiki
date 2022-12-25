@@ -91,6 +91,8 @@ Można również ją załadować poprzez kliknięcie w przycisk `...` obok pola 
 
 3. Jeżeli w pliku XML brakuje jakiegokolwiek parametru lub jego wartość jest niedozwolona (np. litery w liczbach), zostanie ona ustawiona na domyślną (patrz lista niżej).
 
+4. Upewnij się, że w ścieżce do folderu, do którego mają być zapisane dane, nie ma polskich znaków - GIANTS Texture Tool ma z nimi problem, czego skutkiem jest brak plików w katalogu `textures` (tylko jeśli wersja FS jest ustawiona na `FS 22`, w pozostałych przypadkach wszystko powinno być w porządku).
+
 **Struktura pliku konfiguracyjnego:**
 ```XML
 <?xml version='1.0' encoding='utf-8'?>
@@ -206,8 +208,8 @@ W tym momencie tekstury ze zdjęć lotniczych powinny być widoczne w GIANTS Edi
 
 **Uwaga: lista aktualizowana na bieżąco.**
 
-1. *Po uruchomieniu `demgen.exe` nic się nie dzieje, nie pojawia się żadne okno.*
-    - Program utknął na etapie pobierania `texconv.exe` (który nie został uwzględniony w assetach do grudniowego wydania [DirectXTex](https://github.com/microsoft/DirectXTex/releases)) - pobierz ten plik ręcznie z innej dostępnej wersji (np. [z wydania October 2022 pod tym linkiem](https://github.com/microsoft/DirectXTex/releases/download/oct2022/texconv.exe)), przenieś do katalogu z programem demgen i uruchom jeszcze raz.
+1. *Po uruchomieniu `demgen.exe` nic się nie dzieje, nie pojawia się żadne okno.* (Problem pojawia się po wydaniu nowej wersji DirectXTex)
+    - Program utknął na etapie pobierania `texconv.exe` - pobierz ten plik ręcznie z innej dostępnej wersji (np. [z wydania October 2022 pod tym linkiem](https://github.com/microsoft/DirectXTex/releases/download/oct2022/texconv.exe)), przenieś do katalogu z programem demgen i uruchom jeszcze raz.
 
 2. *Brak tekstur terenu w folderze `textures`.*
     - upewnij się, że w ścieżce do folderu, do którego mają być zapisywane dane, nie ma znaków diakrytycznych (typu `ę`, `ś`, `ą`, `ć`, `ż`). Problem z ich interpretacją występuje w chyba każdym programie ze studia GIANTS (od którego pochodzi Texture Tool).
